@@ -23,10 +23,10 @@ const HouseLeaderboard: React.FC = () => {
               </div>
               <span className="text-sm font-bold text-slate-900">{house.points} pts</span>
             </div>
-            <div className="w-full bg-slate-100 rounded-full h-4 overflow-hidden shadow-inner">
+            <div className="w-full bg-slate-100 rounded-full h-4 overflow-hidden shadow-inner border border-slate-200/50">
               <div
                 className={`h-full ${config.bg} transition-all duration-1000 ease-out flex items-center justify-end px-2`}
-                style={{ width: `${Math.max(percentage, 5)}%` }}
+                style={{ width: `${house.points > 0 ? Math.max(percentage, 2) : 0}%` }}
               >
               </div>
             </div>
